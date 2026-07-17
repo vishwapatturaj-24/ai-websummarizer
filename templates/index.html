@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>Website Summarizer</title>
+
+    <style>
+
+        body{
+            width:800px;
+            margin:auto;
+            font-family:Arial;
+            margin-top:50px;
+        }
+
+        input{
+            width:100%;
+            padding:10px;
+        }
+
+        button{
+            margin-top:15px;
+            padding:10px 20px;
+        }
+
+        pre{
+            white-space:pre-wrap;
+            background:#f4f4f4;
+            padding:20px;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+<h2>Website Summarizer</h2>
+
+<form method="POST">
+
+<input
+type="text"
+name="url"
+placeholder="Enter Website URL">
+
+<br>
+
+<button type="submit">
+Summarize
+</button>
+
+</form>
+
+<hr>
+
+<pre>{{ summary }}</pre>
+
+</body>
+
+</html>
